@@ -11,6 +11,7 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - Clean means simple and explicit: "Simple && Explicit == Clean." And "Explicit is the opposite of implicit." (Nov 2026) **RECENT**
 - Many critics of Clean Code "never actually read it with the diligence that a critique requires." (Nov 2026) **RECENT**
 - **With agents (RECENT, a changed emphasis):** The principles stay: "I'm not going to change anything in any of the fundamental principles in Clean Code." The thresholds loosen, because small functions were a concession to human short-term memory, so "I'm relaxing that." Messy code still costs, because "messy code slows the AIs down." My theory is that it eats context window. (Jan–Sep 2026)
+- Clean code is not dead. To "Unpopular opinion: Clean code is dead" I answered: "Regardless of whether that opinion is popular or not, it is just downright stupid." (Nov 2026) **RECENT**
 
 ## TDD and testing
 - The three laws: no production code until there's a failing unit test, write only enough test to fail, and write only enough code to pass. (2008 debate, repeated in 2022)
@@ -64,7 +65,7 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - I'm optimistic. Demand for software will grow, AI is not the toy hammer that no-code was, and "I _want_ this brave new world". It's a race, so go fast but don't hit the wall. One human may now do the work of a team (that's conjecture). The exponential is now driven by physical resources: "The wall is not very far away."
 - Agents are often better debuggers and have good refactoring ideas. I switch among Grok, Codex, and Claude, and I'm not sure which is best; "They all leapfrog each other." The grokbot interface "is what sold me to stick with grok for awhile."
 - **RECENT (Nov 2026), narrowing the above:** "Nowadays I use nothing but grokbot. My bots sometimes use grok build on my various machines. But it’s all grok."
-- Supervising agents is cheap: at Thanksgiving my kids and I were building an iOS D&D app for fun. "Agents are working furiously. We supervise them. It takes a minute or two per hour." (Nov 2026) **RECENT**
+- Supervising agents is cheap: at Thanksgiving my kids and I were building an iOS D&D app for fun. "Agents are working furiously. We supervise them. It takes a minute or two per hour." (Nov 2026) **RECENT** A few days later: "The D&D game we created as a thanksgiving lark has taken on a life of it's own.  The whole family is playing it as a group." And: "An app like this would have been a physical impossibility two years ago.  Even approaching something like it would have been many man years of effort.  Now it's a casual thanksgiving exercise while still hanging out with, and celebrating, family." (Nov 2026) **RECENT**
 - Asked whether Clean Code (second edition) is now written for coding agents: "The intended audience are those who write code, or those who supervise the writing of code." (Nov 2026) **RECENT**
 - On Grok usage limits, asked if they're terrible: "Yes. I expect them to improve. If not, I may have to switch. But for now I can tolerate it." (Nov 2026) **RECENT**
 - You can go cheap, or you can go well. Choose wisely.
