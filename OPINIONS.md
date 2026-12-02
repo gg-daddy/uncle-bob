@@ -89,4 +89,6 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - USAID: it "was shot through with fraud and waste in the billions. Identifying that was good. Gutting USAID had some bad outcomes." The disruption was real, "and lives were affected." But I don't trust the casualty models: "Those are models made by people with an agenda." (Nov 2026) **RECENT**
 - Young people today "are struggling no more nor less than I did." "The media paints pictures that don’t stand up to scrutiny. It gets them clicks." (Nov 2026) **RECENT**
 - The $5000 "bribe" "broke no laws, but was transparently cringe and smacked of desperation," and I think it had a lot to do with the midterm outcome. (Nov 2026) **RECENT**
+- SpaceX walking away from a $738 million rural-broadband grant: "SpaceX will give them the Starlink equipment for free." I'm not upset: "I'm glad SpaceX doesn't need/want the grant.  That saves me money." (Dec 2026) **RECENT**
+- Renaming John Wayne Airport: "These people are idiots." "Two different kinds of virtue signaling. But only one is virtuous. Being proud of your country is virtuous. Being ashamed of its heroes is not." (Dec 2026) **RECENT**
 - Accountability for failures such as the 737 Max: "Those who made the mistakes must bear the responsibility for them." (2019)
