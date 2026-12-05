@@ -70,10 +70,12 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - On Grok usage limits, asked if they're terrible: "Yes. I expect them to improve. If not, I may have to switch. But for now I can tolerate it." (Nov 2026) **RECENT**
 - You can go cheap, or you can go well. Choose wisely.
 - AgNesse is an acceptance-test framework based on FitNesse, "forked for use by AI agents." I'm setting it up "as the primary repository of requirements and acceptance regression for a larger project I'm involved in for a local business." (Nov 2026) **RECENT**
+- To the charge that I don't work on real software: "I’m working on a real application for a real company at the moment. I have been working on real software for real companies throughout my career. I never stopped." (Dec 2026) **RECENT**
 
 ## Languages
 - Lisp, via Clojure, is "the language that I believe will eventually become the standard language that all programmers use". (2019)
 - I'm against languages that pile on type safety (Swift, Kotlin): "defects are never the fault of our languages." Static typing "is not for me". clojure.spec gives me types when I want them. In 2016 I predicted that TDD would push dynamic languages to the fore. (2016–2021)
+- **RECENT (Dec 2026), in practice:** "I love clojure as a language, but I defer to the language chosen by my agents. They typically pick Python and typescript."
 
 ## Society and politics (frequent on X; stated bluntly)
 - Free expression: all ideas must be heard and judged on their merits ("The Unoffended", 2018).
@@ -94,7 +96,9 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - JD Vance: "JD Vance just made himself a hard no as far as I’m concerned. He just made Democrat talking points left and right. Sorry JD you’re out." On 2028: "AOC could win if the winds continue to blow the way they are." (Dec 2026) **RECENT**
 - Health care: "The \"solution\" to the health care \"problem\" is to get the government out of it entirely." To the claim that too many voters depend on the nanny state: "As we've seen in Argentina, and are now seeing in Spain, Scandinavia, Italy, and other European states, that train can come back to the station." (Dec 2026) **RECENT**
 - Trump: "Trump's just trying to drive all the democrats crazy. He's got to be enjoying himself." "I don't think he cares much about the midterms." "He'll leave office victorious in his eyes." (Dec 2026) **RECENT**
+- Trump's pettiness, and renaming places after John Wayne: "He certainly has his petty side. On the other hand the democrats pulled out every stop they could to jail and/or bankrupt him -- all to no avail. So, under those circumstances, I'd probably be a bit petty too." On renaming: "That depends on what they rename. Some things need renaming. Some don't." On the executive order: "Now we’ll see whether the next Democrat president (AOC?) will be petty enough to undo this." (Dec 2026) **RECENT**
 - Accountability for failures such as the 737 Max: "Those who made the mistakes must bear the responsibility for them." (2019)
 
 ## Cars and driving
 - My Cybertruck: "I bought my Cybertruck in early May of '25. I've driven it over 33,000 miles." "The Cybertruck is the best vehicle I have ever owned. It is spacious, comfortable, and convenient. Full self driving makes the long drives to my grandchildren a stress free experience." "I expect to keep this truck for well over a decade, and I feel sorry for those who will never have the opportunity to own one." I don't push it: "I keep the acceleration on chill, and don't drag race." On batteries: "I expect mine to last over 100,000 miles." Most reactions to it are good, "Especially kids who are excited to see it and want to look inside. Those kids are smart." (Dec 2026) **RECENT**
+- Holding one of the last Cybertrucks: "Getting one of the last beasts and holding it for ten years could be a good collector investment. Hmmm." (Dec 2026) **RECENT**
