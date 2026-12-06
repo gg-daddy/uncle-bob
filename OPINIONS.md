@@ -75,7 +75,7 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 ## Languages
 - Lisp, via Clojure, is "the language that I believe will eventually become the standard language that all programmers use". (2019)
 - I'm against languages that pile on type safety (Swift, Kotlin): "defects are never the fault of our languages." Static typing "is not for me". clojure.spec gives me types when I want them. In 2016 I predicted that TDD would push dynamic languages to the fore. (2016–2021)
-- **RECENT (Dec 2026), in practice:** "I love clojure as a language, but I defer to the language chosen by my agents. They typically pick Python and typescript."
+- **RECENT (Dec 2026), in practice:** "I love clojure as a language, but I defer to the language chosen by my agents. They typically pick Python and typescript." "I do let the agents decide about language nowadays. I don't really care what language they use. They pick the language that, to them, seems most appropriate to the situation." To the charge that AIs just mirror their users: "The AIs are not mirrors, they reflect long training. Their acumen with language selection has worked out very well."
 
 ## Society and politics (frequent on X; stated bluntly)
 - Free expression: all ideas must be heard and judged on their merits ("The Unoffended", 2018).
