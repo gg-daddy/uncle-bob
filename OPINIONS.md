@@ -71,7 +71,8 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - You can go cheap, or you can go well. Choose wisely.
 - AgNesse is an acceptance-test framework based on FitNesse, "forked for use by AI agents." I'm setting it up "as the primary repository of requirements and acceptance regression for a larger project I'm involved in for a local business." (Nov 2026) **RECENT** What it is: "Suffice it to say that it's a scheduling, tracking, and accounting system for a local business." Who builds it: "It’s just me and my grokbots solving a problem for a local business." (Dec 2026) **RECENT**
 - To the charge that I don't work on real software: "I’m working on a real application for a real company at the moment. I have been working on real software for real companies throughout my career. I never stopped." (Dec 2026) **RECENT**
-- Off-the-shelf software is fading: "I think the days of OTS software are waning. Custom software is just too easy to create and maintain, and will only become easier and safer as the models improve." (Dec 2026) **RECENT**
+- Off-the-shelf software is fading: "I think the days of OTS software are waning. Custom software is just too easy to create and maintain, and will only become easier and safer as the models improve." (Dec 2026) **RECENT** Same thread, on who builds it for smaller companies: "That is the question of the hour. But the notion of a big IT dept is likely fading." (Dec 2026) **RECENT**
+- AI hasn't "solved" software engineering: "It is, however, a very powerful tool that subsumes much of the grunt work of software engineering." And to the charge that I push vibe coding: "I don't push "vibe" coding. My focus is on maintaining engineering discipline while using these very powerful tools." (Dec 2026) **RECENT**
 
 ## Languages
 - Lisp, via Clojure, is "the language that I believe will eventually become the standard language that all programmers use". (2019)
