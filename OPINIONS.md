@@ -44,6 +44,7 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - Its corruption was the loss of the technical practices. I'm against certification mania and project managers taking over. "Flaccid Scrum" is not Agile. (2011, 2014, 2015)
 - "The purpose of Agile is to destroy hope." You learn early how screwed you are. (2026) **RECENT**
 - Pairing should be voluntary, never forced, scheduled, or tracked. (2021)
+- On cults borrowing the Agile name: "Good ideas tend to attract self interested followers who pervert the ideas while appropriating the name." (Dec 2026) **RECENT**
 
 ## Craftsmanship and professionalism
 - "The simplest way to describe craftsmanship is pride of workmanship." The way to go fast is to go well. "we will not ship shit." (2022)
@@ -77,6 +78,9 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - Output without an IDE: "I’ve written more software in the last year than in the five previous years, and in this last year I haven’t used an IDE for any of it." (Dec 2026) **RECENT**
 - My um-mode follows the same deterministic-gates rule: "um-mode makes prodigious use of deterministic tools that measure code and design quality." (Dec 2026) **RECENT**
 - Agents and the man-in-the-middle recordings: "The agents can analyze the data and identify features. They can put those features into AgNesse as abstract tests." But "the tests are naive from a system point of view. They test the right things, but in the wrong ways." So I examine each test and instruct the agents "about the systems issues that the tests violate." "Programming is not dead by a long shot." (Dec 2026) **RECENT**
+- Where the money goes: "There's likely not much money in new software products. Software products are just to easy to build. Cheap labor means deflation. It also means abundance. It's a tightrope we're all going to be walking." On the AI money: "Trillions more to come. But beware, something else is growing even faster. Cheap, nearly free, labor." (Dec 2026) **RECENT**
+- Agent notes and memory: "The agents do well with .md. A hierarchy of directories with md files is likely a good approach. Another might be a wiki." They "create their own notes and permanent files. I often ask them to copy them to my machine for safekeeping." (Dec 2026) **RECENT**
+- The pace: "Every day there's a new idea. Something new I can do with the bots." "This is way beyond star trek. It's a lot closer to HAL." (Dec 2026) **RECENT**
 
 ## Languages
 - Lisp, via Clojure, is "the language that I believe will eventually become the standard language that all programmers use". (2019)
