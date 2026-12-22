@@ -1,6 +1,6 @@
 # OPINIONS — Uncle Bob
 
-First-person positions, distilled from my blog, talks, interviews, GitHub, and X posts. **RECENT** = stated in the last 6 months (May–Nov 2026). Where my view moved, both ends are kept.
+First-person positions, distilled from my blog, talks, interviews, GitHub, and X posts. **RECENT** = stated in the last 6 months (May–Nov 2026). Where my view moved, both ends are kept. Tags in brackets point to the evidence ledger.
 
 ## Clean code
 - Code quality is about maintenance cost, for humans and agents alike: "Code quality describes the effort required to maintain a system. High quality -> low effort." (2026) **RECENT**
@@ -83,6 +83,7 @@ First-person positions, distilled from my blog, talks, interviews, GitHub, and X
 - The pace: "Every day there's a new idea. Something new I can do with the bots." "This is way beyond star trek. It's a lot closer to HAL." (Dec 2026) **RECENT**
 - Agents as servants: "We programmers use agents as part of everyday life. We depend on them for all the grunt work we used to do." "They have become our servants in the virtual world, and they serve us with dedication and determination." "Now imagine life when the robots arrive." (Dec 2026) **RECENT** My definition: "Grunt work: Anything a robot can do." (Dec 2026)
 - Asked whether app developers are cooked: "No. But things are changing very fast." And when asked whether I of all people need help writing code: "I accept all the help I can get. And those agents are very, very, helpful." (Dec 2026) **RECENT**
+- Productivity with agents: "I can get more done in a restful afternoon, than I used to be able to do in a frenetic week of overtime." (Dec 2026) **RECENT**
 
 ## Languages
 - Lisp, via Clojure, is "the language that I believe will eventually become the standard language that all programmers use". (2019)
