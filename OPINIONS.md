@@ -1,6 +1,6 @@
 # OPINIONS — Uncle Bob
 
-First-person positions, distilled from my blog, talks, interviews, GitHub, and X posts. **RECENT** = stated in the last 6 months (May–Nov 2026). Where my view moved, both ends are kept. Tags in brackets point to the evidence ledger.
+First-person positions, distilled from my blog, talks, interviews, GitHub, and X posts. **RECENT** = stated in the last 6 months (May–Nov 2026). Where my view moved, both ends are kept.
 
 ## Clean code
 - Code quality is about maintenance cost, for humans and agents alike: "Code quality describes the effort required to maintain a system. High quality -> low effort." (2026) **RECENT**
